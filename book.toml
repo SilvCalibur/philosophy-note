@@ -1,9 +1,11 @@
-[book]
+﻿[book]
 title = "哲学学习笔记"
 authors = ["SilvCaliber"]
 language = "zh-CN"
 src = "src"
 
 [output.html]
+additional-css = ["theme/custom.css"]
 default-theme = "dark"
 preferred-dark-theme = "coal"
+
